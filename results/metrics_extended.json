@@ -1,0 +1,138 @@
+{
+  "horizon": {
+    "1h": {
+      "MAE_m": 0.0077,
+      "highrisk_F1": 0.9533,
+      "highrisk_recall": 0.961,
+      "highrisk_AUROC": 0.9995,
+      "interval_coverage_80_90": 0.9214,
+      "mean_interval_width_m": 0.0375
+    },
+    "3h": {
+      "MAE_m": 0.01,
+      "highrisk_F1": 0.9405,
+      "highrisk_recall": 0.9591,
+      "highrisk_AUROC": 0.9992,
+      "interval_coverage_80_90": 0.9313,
+      "mean_interval_width_m": 0.0464
+    },
+    "6h": {
+      "MAE_m": 0.0158,
+      "highrisk_F1": 0.9263,
+      "highrisk_recall": 0.939,
+      "highrisk_AUROC": 0.9985,
+      "interval_coverage_80_90": 0.9276,
+      "mean_interval_width_m": 0.0718
+    }
+  },
+  "hard_mode": {
+    "CrisisSense (5 feeds + modality dropout)": {
+      "easy": {
+        "MAE_m": 0.0158,
+        "highrisk_F1": 0.9263,
+        "highrisk_recall": 0.939,
+        "highrisk_AUROC": 0.9985,
+        "interval_coverage_80_90": 0.9276,
+        "mean_interval_width_m": 0.0718
+      },
+      "hard": {
+        "MAE_m": 0.0507,
+        "highrisk_F1": 0.702,
+        "highrisk_recall": 0.77,
+        "highrisk_AUROC": 0.966,
+        "interval_coverage_80_90": 0.5225,
+        "mean_interval_width_m": 0.1251
+      }
+    },
+    "5 feeds, no dropout": {
+      "easy": {
+        "MAE_m": 0.0145,
+        "highrisk_F1": 0.9275,
+        "highrisk_recall": 0.9411,
+        "highrisk_AUROC": 0.9985,
+        "interval_coverage_80_90": 0.9213,
+        "mean_interval_width_m": 0.0651
+      },
+      "hard": {
+        "MAE_m": 0.0572,
+        "highrisk_F1": 0.4948,
+        "highrisk_recall": 0.42,
+        "highrisk_AUROC": 0.9541,
+        "interval_coverage_80_90": 0.406,
+        "mean_interval_width_m": 0.0551
+      }
+    },
+    "Sensors only": {
+      "easy": {
+        "MAE_m": 0.0285,
+        "highrisk_F1": 0.8865,
+        "highrisk_recall": 0.8734,
+        "highrisk_AUROC": 0.9948,
+        "interval_coverage_80_90": 0.9142,
+        "mean_interval_width_m": 0.1201
+      },
+      "hard": {
+        "MAE_m": 0.084,
+        "highrisk_F1": 0.3571,
+        "highrisk_recall": 0.3026,
+        "highrisk_AUROC": 0.7184,
+        "interval_coverage_80_90": 0.6402,
+        "mean_interval_width_m": 0.0862
+      }
+    },
+    "Terrain+weather+sensors": {
+      "easy": {
+        "MAE_m": 0.0144,
+        "highrisk_F1": 0.9283,
+        "highrisk_recall": 0.9355,
+        "highrisk_AUROC": 0.9985,
+        "interval_coverage_80_90": 0.922,
+        "mean_interval_width_m": 0.0645
+      },
+      "hard": {
+        "MAE_m": 0.0574,
+        "highrisk_F1": 0.4985,
+        "highrisk_recall": 0.4244,
+        "highrisk_AUROC": 0.9551,
+        "interval_coverage_80_90": 0.4263,
+        "mean_interval_width_m": 0.0543
+      }
+    },
+    "Terrain+weather (no sensors)": {
+      "easy": {
+        "MAE_m": 0.0298,
+        "highrisk_F1": 0.8233,
+        "highrisk_recall": 0.8253,
+        "highrisk_AUROC": 0.9915,
+        "interval_coverage_80_90": 0.9361,
+        "mean_interval_width_m": 0.1242
+      },
+      "hard": {
+        "MAE_m": 0.0425,
+        "highrisk_F1": 0.7345,
+        "highrisk_recall": 0.7567,
+        "highrisk_AUROC": 0.9797,
+        "interval_coverage_80_90": 0.5734,
+        "mean_interval_width_m": 0.1406
+      }
+    }
+  },
+  "unseen_extreme_storms": {
+    "in_distribution_test": {
+      "MAE_m": 0.0158,
+      "highrisk_F1": 0.9263,
+      "highrisk_recall": 0.939,
+      "highrisk_AUROC": 0.9985,
+      "interval_coverage_80_90": 0.9276,
+      "mean_interval_width_m": 0.0718
+    },
+    "extreme_80mm_per_h": {
+      "MAE_m": 0.0479,
+      "highrisk_F1": 0.9018,
+      "highrisk_recall": 0.8387,
+      "highrisk_AUROC": 0.9943,
+      "interval_coverage_80_90": 0.7916,
+      "mean_interval_width_m": 0.1284
+    }
+  }
+}

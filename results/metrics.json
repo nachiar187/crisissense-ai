@@ -1,0 +1,284 @@
+{
+  "full_model": {
+    "MAE_m": 0.015758882139881532,
+    "RMSE_m": 0.04301887976436678,
+    "severity_macroF1": 0.8414090345302766,
+    "highrisk_F1": 0.9263338578171936,
+    "highrisk_precision": 0.9140437544107269,
+    "highrisk_recall": 0.9389589676671016,
+    "highrisk_IoU": 0.8627764455102584,
+    "highrisk_AUROC": 0.9984520851998561,
+    "ECE": 0.004109790621357884,
+    "interval_coverage_80_90": 0.9276444444444445,
+    "mean_interval_width_m": 0.07182253887261372
+  },
+  "baseline_physics_rule": {
+    "MAE_m": 0.049154473254054906,
+    "highrisk_F1": 0.7093937991670523
+  },
+  "baseline_mean_predictor": {
+    "MAE_m": 0.12501346095021024
+  },
+  "ablation": {
+    "terrain only": {
+      "MAE_m": 0.07073381549079918,
+      "RMSE_m": 0.146686753227796,
+      "severity_macroF1": 0.44799043731258975,
+      "highrisk_F1": 0.6363145387772737,
+      "highrisk_precision": 0.5070143730097254,
+      "highrisk_recall": 0.8541394809337393,
+      "highrisk_IoU": 0.46661386138613864,
+      "highrisk_AUROC": 0.9645200892465556,
+      "ECE": 0.02405776110881516,
+      "interval_coverage_80_90": 0.9104222222222222,
+      "mean_interval_width_m": 0.3129810928515746
+    },
+    "weather only": {
+      "MAE_m": 0.09316251854783332,
+      "RMSE_m": 0.17540061436399335,
+      "severity_macroF1": 0.3036670037802029,
+      "highrisk_F1": 0.2885623003194888,
+      "highrisk_precision": 0.20430691277596816,
+      "highrisk_recall": 0.491083079599826,
+      "highrisk_IoU": 0.16860812425328556,
+      "highrisk_AUROC": 0.7608739891553512,
+      "ECE": 0.008183719283482436,
+      "interval_coverage_80_90": 0.8832555555555556,
+      "mean_interval_width_m": 0.4162513992434918
+    },
+    "sensors only": {
+      "MAE_m": 0.02847557329100704,
+      "RMSE_m": 0.06312388900928045,
+      "severity_macroF1": 0.7505308702691103,
+      "highrisk_F1": 0.8865342163355409,
+      "highrisk_precision": 0.9000448229493501,
+      "highrisk_recall": 0.8734232274902132,
+      "highrisk_IoU": 0.796193497224425,
+      "highrisk_AUROC": 0.9948155754266428,
+      "ECE": 0.00845165713155915,
+      "interval_coverage_80_90": 0.9141888888888889,
+      "mean_interval_width_m": 0.12005208628766327
+    },
+    "satellite only": {
+      "MAE_m": 0.07756335646916118,
+      "RMSE_m": 0.15358989559839445,
+      "severity_macroF1": 0.41269627637285916,
+      "highrisk_F1": 0.5415842889152498,
+      "highrisk_precision": 0.49643590672949134,
+      "highrisk_recall": 0.5957662751921126,
+      "highrisk_IoU": 0.3713511070944419,
+      "highrisk_AUROC": 0.9249328990479752,
+      "ECE": 0.012817270821949701,
+      "interval_coverage_80_90": 0.8909222222222222,
+      "mean_interval_width_m": 0.3433463899804018
+    },
+    "reports only": {
+      "MAE_m": 0.09054476038864379,
+      "RMSE_m": 0.16573187869279857,
+      "severity_macroF1": 0.3725298351661718,
+      "highrisk_F1": 0.47070750959519153,
+      "highrisk_precision": 0.47019675925925924,
+      "highrisk_recall": 0.47121937074090187,
+      "highrisk_IoU": 0.30779429870252867,
+      "highrisk_AUROC": 0.7917210965802824,
+      "ECE": 0.012886580095446685,
+      "interval_coverage_80_90": 0.8657555555555555,
+      "mean_interval_width_m": 0.3938444489397563
+    },
+    "terrain+weather": {
+      "MAE_m": 0.02975642256922709,
+      "RMSE_m": 0.08101490850058389,
+      "severity_macroF1": 0.712258221391391,
+      "highrisk_F1": 0.8233166992116873,
+      "highrisk_precision": 0.8213564213564214,
+      "highrisk_recall": 0.8252863563868349,
+      "highrisk_IoU": 0.6996926859250153,
+      "highrisk_AUROC": 0.9914728206108356,
+      "ECE": 0.00993040633352335,
+      "interval_coverage_80_90": 0.9360555555555555,
+      "mean_interval_width_m": 0.12424572321913248
+    },
+    "terrain+weather+sensors": {
+      "MAE_m": 0.01439117794542573,
+      "RMSE_m": 0.040202891302094805,
+      "severity_macroF1": 0.8498676352925647,
+      "highrisk_F1": 0.9283453237410072,
+      "highrisk_precision": 0.9213194345280594,
+      "highrisk_recall": 0.9354791938523996,
+      "highrisk_IoU": 0.8662728249194415,
+      "highrisk_AUROC": 0.9985429845535426,
+      "ECE": 0.0028553145107665227,
+      "interval_coverage_80_90": 0.9220111111111111,
+      "mean_interval_width_m": 0.06450745976126201
+    },
+    "ALL 5 modalities (CrisisSense)": {
+      "MAE_m": 0.015758882139881532,
+      "RMSE_m": 0.04301887976436678,
+      "severity_macroF1": 0.8414090345302766,
+      "highrisk_F1": 0.9263338578171936,
+      "highrisk_precision": 0.9140437544107269,
+      "highrisk_recall": 0.9389589676671016,
+      "highrisk_IoU": 0.8627764455102584,
+      "highrisk_AUROC": 0.9984520851998561,
+      "ECE": 0.004109790621357884,
+      "interval_coverage_80_90": 0.9276444444444445,
+      "mean_interval_width_m": 0.07182253887261372
+    }
+  },
+  "robustness_missing": {
+    "none": {
+      "MAE_m": 0.015758882139881532,
+      "RMSE_m": 0.04301887976436678,
+      "severity_macroF1": 0.8414090345302766,
+      "highrisk_F1": 0.9263338578171936,
+      "highrisk_precision": 0.9140437544107269,
+      "highrisk_recall": 0.9389589676671016,
+      "highrisk_IoU": 0.8627764455102584,
+      "highrisk_AUROC": 0.9984520851998561,
+      "ECE": 0.004109790621357884,
+      "interval_coverage_80_90": 0.9276444444444445,
+      "mean_interval_width_m": 0.07182253887261372
+    },
+    "missing terrain": {
+      "MAE_m": 0.02107515387582844,
+      "RMSE_m": 0.049444173522633174,
+      "severity_macroF1": 0.789043993423063,
+      "highrisk_F1": 0.9054411764705882,
+      "highrisk_precision": 0.9185439355512457,
+      "highrisk_recall": 0.892706974046687,
+      "highrisk_IoU": 0.8272202069058175,
+      "highrisk_AUROC": 0.9971388006489084,
+      "ECE": 0.002766788962856357,
+      "interval_coverage_80_90": 0.9278,
+      "mean_interval_width_m": 0.10761529741996086
+    },
+    "missing satellite": {
+      "MAE_m": 0.016215835825263755,
+      "RMSE_m": 0.04272989671669855,
+      "severity_macroF1": 0.8400938325582765,
+      "highrisk_F1": 0.9233404710920771,
+      "highrisk_precision": 0.9093209616195698,
+      "highrisk_recall": 0.937799043062201,
+      "highrisk_IoU": 0.8575974542561655,
+      "highrisk_AUROC": 0.9984414407285155,
+      "ECE": 0.00462230159175616,
+      "interval_coverage_80_90": 0.9240666666666667,
+      "mean_interval_width_m": 0.07423163019283036
+    },
+    "missing weather": {
+      "MAE_m": 0.026057821625634834,
+      "RMSE_m": 0.05618060235266293,
+      "severity_macroF1": 0.7787870178542494,
+      "highrisk_F1": 0.8962331201137171,
+      "highrisk_precision": 0.8789906594172592,
+      "highrisk_recall": 0.9141655792373495,
+      "highrisk_IoU": 0.8119768190598841,
+      "highrisk_AUROC": 0.9969858315177409,
+      "ECE": 0.00717145539725576,
+      "interval_coverage_80_90": 0.9273111111111111,
+      "mean_interval_width_m": 0.12082210427912762
+    },
+    "missing sensors": {
+      "MAE_m": 0.028150156750303964,
+      "RMSE_m": 0.07356293102277116,
+      "severity_macroF1": 0.726316385832862,
+      "highrisk_F1": 0.8386672512056116,
+      "highrisk_precision": 0.8453380468404772,
+      "highrisk_recall": 0.8321009134406263,
+      "highrisk_IoU": 0.7221593053982635,
+      "highrisk_AUROC": 0.9928450117813327,
+      "ECE": 0.008700958427049021,
+      "interval_coverage_80_90": 0.9246888888888889,
+      "mean_interval_width_m": 0.14905347925492116
+    },
+    "missing reports": {
+      "MAE_m": 0.01598042462392048,
+      "RMSE_m": 0.04377695933961565,
+      "severity_macroF1": 0.839053002319101,
+      "highrisk_F1": 0.924924924924925,
+      "highrisk_precision": 0.9123994921709692,
+      "highrisk_recall": 0.937799043062201,
+      "highrisk_IoU": 0.8603351955307262,
+      "highrisk_AUROC": 0.9984432116084385,
+      "ECE": 0.004128060922460748,
+      "interval_coverage_80_90": 0.9280555555555555,
+      "mean_interval_width_m": 0.07238122439378446
+    },
+    "missing sensors+satellite": {
+      "MAE_m": 0.030281074525822876,
+      "RMSE_m": 0.07725351142006984,
+      "severity_macroF1": 0.7075116412286415,
+      "highrisk_F1": 0.8258764852574446,
+      "highrisk_precision": 0.8356835386670625,
+      "highrisk_recall": 0.8162969406988546,
+      "highrisk_IoU": 0.7033983008495752,
+      "highrisk_AUROC": 0.9918895531468204,
+      "ECE": 0.009387972625699549,
+      "interval_coverage_80_90": 0.9410555555555555,
+      "mean_interval_width_m": 0.14884403775767258
+    }
+  },
+  "robustness_noise": {
+    "0": {
+      "MAE_m": 0.015758882139881532,
+      "RMSE_m": 0.04301887976436678,
+      "severity_macroF1": 0.8414090345302766,
+      "highrisk_F1": 0.9263338578171936,
+      "highrisk_precision": 0.9140437544107269,
+      "highrisk_recall": 0.9389589676671016,
+      "highrisk_IoU": 0.8627764455102584,
+      "highrisk_AUROC": 0.9984520851998561,
+      "ECE": 0.004109790621357884,
+      "interval_coverage_80_90": 0.9276444444444445,
+      "mean_interval_width_m": 0.07182253887261372
+    },
+    "0.25": {
+      "MAE_m": 0.034209466867287895,
+      "RMSE_m": 0.09372213735691957,
+      "severity_macroF1": 0.6942434968910827,
+      "highrisk_F1": 0.7786834714706486,
+      "highrisk_precision": 0.7379901324331343,
+      "highrisk_recall": 0.8241264317819341,
+      "highrisk_IoU": 0.6375771172181717,
+      "highrisk_AUROC": 0.9856348401527276,
+      "ECE": 0.02354204892080161,
+      "interval_coverage_80_90": 0.5979666666666666,
+      "mean_interval_width_m": 0.07767308805111166
+    },
+    "0.5": {
+      "MAE_m": 0.06329768945844422,
+      "RMSE_m": 0.16756984268934275,
+      "severity_macroF1": 0.5785537038572628,
+      "highrisk_F1": 0.6366531912287149,
+      "highrisk_precision": 0.5511719164280412,
+      "highrisk_recall": 0.7535160214586052,
+      "highrisk_IoU": 0.4669781651541019,
+      "highrisk_AUROC": 0.9614866469608383,
+      "ECE": 0.05321936318661466,
+      "interval_coverage_80_90": 0.4445222222222222,
+      "mean_interval_width_m": 0.0876678629166646
+    },
+    "1.0": {
+      "MAE_m": 0.1300218497549465,
+      "RMSE_m": 0.2879027069228991,
+      "severity_macroF1": 0.4569894942602106,
+      "highrisk_F1": 0.453845786127444,
+      "highrisk_precision": 0.3385394380259592,
+      "highrisk_recall": 0.6882702624329419,
+      "highrisk_IoU": 0.2935320306702943,
+      "highrisk_AUROC": 0.9139170768046377,
+      "ECE": 0.11372901639334212,
+      "interval_coverage_80_90": 0.30983333333333335,
+      "mean_interval_width_m": 0.1139070382887523
+    }
+  },
+  "dropout_benefit_missing_sensors+satellite": {
+    "with_modality_dropout": 0.030281074525822876,
+    "without": 0.0509032379495497
+  },
+  "early_warning": {
+    "median_lead_h": 6.0,
+    "mean_lead_h": 5.9425742574257425,
+    "early_warning_rate": 0.9947472094550229
+  }
+}
