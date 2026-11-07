@@ -60,7 +60,7 @@ Python 3.10+, NumPy, SciPy, scikit-learn (HistGradientBoosting), pandas, Plotly,
 
 ## Installation
 ```bash
-git clone https://github.com/nachiar187/crisissense-ai.git
+git clone https://github.com/nachiar187/crisissense-ai
 cd crisissense-ai
 python -m venv venv
 venv\Scripts\activate          # Windows   (macOS/Linux: source venv/bin/activate)
@@ -156,7 +156,7 @@ Interactive map (standalone, open in a browser): `results/risk_map.html`.
 ![Evidence panel](docs/screenshots/evidence.png)
 -->
 
-**Demo video:** https://crisissense-ai-kxftzkhagvr48e6dgvv9ot.streamlit.app/
+**Live link:** [https://crisissense-ai-kxftzkhagvr48e6dgvv9ot.streamlit.app/]
 
 ## Limitations
 - **Results come from synthetic data** in which sensors are highly informative, so scores are optimistic. They show the method works and is robust, not real-world accuracy.
