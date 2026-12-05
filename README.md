@@ -157,7 +157,7 @@ Interactive map (standalone, open in a browser): `results/risk_map.html`.
 -->
 
 **Live Demo:** 
-**You can view the live application here: [CrisisSense AI Live Demo] (https://crisissense-ai-jnui.onrender.com/)**
+**You can view the live application here: [CrisisSense AI Live Demo] (https://crisissense-ai-jnui.onrender.com/)** 
 
 ## Limitations
 - **Results come from synthetic data** in which sensors are highly informative, so scores are optimistic. They show the method works and is robust, not real-world accuracy.
